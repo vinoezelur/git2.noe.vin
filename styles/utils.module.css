@@ -75,9 +75,9 @@
 .picsImageContainer {
     flex: 0 0 auto;
     max-width: 50%;
-    background: white;
+    background: var(--polaroid-bg);
     padding: 1rem;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 8px var(--polaroid-shadow);
     border-radius: 4px;
 }
 
@@ -105,8 +105,8 @@
 .picsContent {
     flex: 1;
     font-size: 0.8rem;
-    background: #f5f5f5;
+    background: var(--note-bg);
     padding: 1rem;
     border-radius: 8px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 0 10px var(--note-shadow);
 }

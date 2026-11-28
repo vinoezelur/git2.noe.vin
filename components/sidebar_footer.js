@@ -3,6 +3,7 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 import styles from "../styles/sidebar.module.css";
 import Date from "./date";
+import DarkModeToggle from "./dark-mode-toggle";
 
 export default function Footer() {
     return (
@@ -19,6 +20,7 @@ export default function Footer() {
                             />
                         </a>
                     </div>
+                    <DarkModeToggle />
                     <div className={styles.instaLogo}>
                         <a href="https://instagram.com/vinoe.zelur" target="_blank" rel="noopener noreferrer">
                             <Image
