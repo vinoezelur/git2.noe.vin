@@ -3,13 +3,16 @@ title: 'What do you eat ?'
 date: '2026-10-02'
 ---
 # FAQs about what I eat  
-In my several years of human existence, I donno why, but many a time I have been asked these qns. Ergo, this blog.  
+In my several years of human existence, I donno why, but many a time I have been asked these qns. Thus, this.  
 1. நீ எல்லாம் சோறு தானே தின்னுவ ?  
    subtitle: Do you eat steamed rice ?  
 2. சோத்துல உப்பு போட்டு தானே சாப்பிடுவ ?  
    subtitle: You add salt to your rice when you eat it, right ?  
 
-## Breakfast
+<details open>
+<summary className="flex items-center gap-2 cursor-pointer">
+  <h2 className="m-0">Breakfast (35 mins)</h2></summary>
+
 #### Step 1: La chanson
 The second most important choice of the day, after dragging myself out of bed, is without doubt choosing a song: Preferably bass-heavy. Definitely lossless.
 
@@ -31,7 +34,7 @@ Scroll Insta for a few mins till the water boils. There will be clear indicators
 1. realise how addicted i am to insta, n switch off the now half evaporated water (or) 
 2. realise how addicted i am to insta, n reboil the now room-temperature water using kettle
 
-Add all the ingredients above and let the water cool to a palatable temperature. While it is cooling, collect the ingredients for Step 3 in a bowl. Drink the concoction.
+Add all the ingredients above and let the water cool to a palatable temperature. While it is cooling, collect the ingredients for Step 3 in a bowl. Drink the concoction. This is the eat the frog moment. Life gets better from here.
 
 #### Cleaning instructions:  
 The cup may be rinsed but doesn't need to be washed. The saucepan and teaspoon should be washed. Kettle can be washed once a week. End of saucepan and teaspoon services.
@@ -86,7 +89,12 @@ Wash the cup. End of cup services.
 
 #### Overall time: 35 minutes, including cleaning and eating
 
-## Lunch  
+</details>
+
+<details>
+<summary className="flex items-center gap-2 cursor-pointer">
+  <h2 className="m-0">Lunch (30 mins)</h2></summary>
+
 #### Step 1: The Carrots
 This is the easiest part of lunch. Scrape the skin off 2 medium-sized carrots directly into the compost bin. No other utensils required.  
 Place 125 g of marinated chicken in the air fryer and set it for 11 minutes. Use parchment paper.  
@@ -114,7 +122,12 @@ Once the chicken is done, you can either transfer it to a plate or eat it direct
 #### Overall time: 30 minutes, including cleaning and eating
 
 
-## Dinner
+</details>
+
+<details>
+<summary className="flex items-center gap-2 cursor-pointer">
+  <h2 className="m-0">Dinner (15 mins)</h2></summary>
+
 #### Step 1: The cucumber
 Take a 125–150 g basa fillet out of the freezer and defrost it in the microwave on a plate. Usually, it takes 2 minutes 30 seconds on defrost mode.  
 Scrape off the skin of a cucumber, directly into the compost bin and munch it away. No other utensils are required.
@@ -135,5 +148,5 @@ Rinse or wash the same plate and use it for eating.
 - Nothing. Wash everything thoroughly. Wipe the counter, you filthy animal.
 
 #### Overall time: 15 minutes, including cleaning and eating
-
+</details>
 
